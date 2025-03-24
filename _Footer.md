@@ -1,1 +1,1 @@
-WealthWise Labs. All rights reserved!
+WealthWise Labs. All rights reserved.
